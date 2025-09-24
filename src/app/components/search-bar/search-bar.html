@@ -1,0 +1,46 @@
+<div class="search-bar">
+  <div class="search-input-wrapper">
+    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+      <circle cx="11" cy="11" r="8"></circle>
+      <path d="m21 21-4.35-4.35"></path>
+    </svg>
+
+    <input
+      #searchInput
+      type="text"
+      [(ngModel)]="searchTerm"
+      class="search-input"
+      placeholder="Search the Met Collection..."
+      aria-label="Search artworks"
+    />
+
+    @if (searchTerm.length > 0) {
+      <button
+        class="clear-button"
+        (click)="clearSearch()"
+        aria-label="Clear search"
+        type="button"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    }
+
+    @if (loading()) {
+      <div class="loading-spinner" aria-label="Searching...">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path d="M12 2v4"></path>
+          <path d="M12 18v4"></path>
+          <path d="m4.93 4.93 2.83 2.83"></path>
+          <path d="m16.24 16.24 2.83 2.83"></path>
+          <path d="M2 12h4"></path>
+          <path d="M18 12h4"></path>
+          <path d="m4.93 19.07 2.83-2.83"></path>
+          <path d="m16.24 7.76 2.83-2.83"></path>
+        </svg>
+      </div>
+    }
+  </div>
+</div>
