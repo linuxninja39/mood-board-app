@@ -2,7 +2,9 @@ import { Injectable, signal, computed } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable, of, forkJoin, from, throwError } from 'rxjs';
 import { map, catchError, switchMap, tap } from 'rxjs/operators';
-import { ArtItem, MetSearchResponse, MetObjectResponse } from '../models/art-item.interface';
+import { ArtItem } from '../models/art-item.interface';
+import { MetSearchResponse } from '../models/met-search-response.interface';
+import { MetObjectResponse } from '../models/met-object-response.interface';
 
 @Injectable({
   providedIn: 'root'

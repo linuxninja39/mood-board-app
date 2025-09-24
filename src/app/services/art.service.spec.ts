@@ -1,7 +1,9 @@
 import { TestBed } from '@angular/core/testing';
 import { HttpClientTestingModule, HttpTestingController } from '@angular/common/http/testing';
 import { ArtService } from './art.service';
-import { ArtItem, MetSearchResponse, MetObjectResponse } from '../models/art-item.interface';
+import { ArtItem } from '../models/art-item.interface';
+import { MetSearchResponse } from '../models/met-search-response.interface';
+import { MetObjectResponse } from '../models/met-object-response.interface';
 
 describe('ArtService', () => {
   let service: ArtService;

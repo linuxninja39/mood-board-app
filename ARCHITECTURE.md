@@ -55,12 +55,19 @@ src/app/
 │   ├── art.service.ts
 │   └── art.service.spec.ts
 ├── models/
-│   └── art-item.interface.ts
+│   ├── art-item.interface.ts
+│   ├── met-search-response.interface.ts
+│   └── met-object-response.interface.ts
 ├── app.component.ts
 ├── app.component.html
 ├── app.component.scss
 └── app.component.spec.ts
 ```
+
+### Interface Organization
+- **One interface per file**: Each interface should be in its own file
+- **File naming**: Files should be named after the interface they contain (e.g., `art-item.interface.ts` for `ArtItem` interface)
+- **Import structure**: Import interfaces individually from their respective files
 
 ## Data Flow Architecture
 

@@ -95,6 +95,12 @@ GET https://collectionapi.metmuseum.org/public/collection/v1/objects/{objectID}
 5. **Empty States**: Display helpful messages when gallery/board is empty
 6. **Drag Constraints**: Limit mood board to 6-9 items for UI manageability
 
+## Coding Standards
+
+- **One interface per file**: Each interface must be in its own file
+- **Interface file naming**: Files should be named after the interface (e.g., `art-item.interface.ts` for `ArtItem`)
+- **Import structure**: Import interfaces individually from their respective files
+
 ## Testing Focus Areas
 
 - ArtService: API calls, signal updates, localStorage sync

@@ -7,19 +7,3 @@ export interface ArtItem {
   department?: string;
   objectDate?: string;
 }
-
-export interface MetSearchResponse {
-  total: number;
-  objectIDs: number[] | null;
-}
-
-export interface MetObjectResponse {
-  objectID: number;
-  title: string;
-  artistDisplayName: string;
-  primaryImage: string;
-  primaryImageSmall: string;
-  department: string;
-  objectDate: string;
-  isPublicDomain: boolean;
-}
