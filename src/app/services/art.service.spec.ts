@@ -1,5 +1,7 @@
 import { TestBed } from '@angular/core/testing';
+import { provideZonelessChangeDetection } from '@angular/core';
 import { HttpClientTestingModule, HttpTestingController } from '@angular/common/http/testing';
+import { HttpClient } from '@angular/common/http';
 import { ArtService } from './art.service';
 import { ArtItem } from '../models/art-item.interface';
 import { MetSearchResponse } from '../models/met-search-response.interface';
@@ -14,7 +16,10 @@ describe('ArtService', () => {
     localStorage.clear();
     TestBed.configureTestingModule({
       imports: [HttpClientTestingModule],
-      providers: [ArtService]
+      providers: [
+        ArtService,
+        provideZonelessChangeDetection()
+      ]
     });
     service = TestBed.inject(ArtService);
     httpMock = TestBed.inject(HttpTestingController);

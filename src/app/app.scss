@@ -86,7 +86,7 @@
   z-index: 5;
 }
 
-.board-section {
+.gallery-section {
   position: sticky;
   top: 2rem;
   height: fit-content;
@@ -99,20 +99,20 @@
   }
 }
 
-// Scrollbar styles
-.board-section::-webkit-scrollbar {
+// Scrollbar styles for gallery
+.gallery-section::-webkit-scrollbar {
   width: 8px;
 }
 
-.board-section::-webkit-scrollbar-track {
+.gallery-section::-webkit-scrollbar-track {
   background: #f1f1f1;
 }
 
-.board-section::-webkit-scrollbar-thumb {
+.gallery-section::-webkit-scrollbar-thumb {
   background: #a1887f;
   border-radius: 4px;
 }
 
-.board-section::-webkit-scrollbar-thumb:hover {
+.gallery-section::-webkit-scrollbar-thumb:hover {
   background: #8d6e63;
 }
